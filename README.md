@@ -1,15 +1,15 @@
 # GMPA - STEVFNs modelling
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://choosealicense.com/licenses/mit/)
-![GitHub commit activity](https://img.shields.io/github/commit-activity/y/m-sgstyb/stevfns-gmpa?color=green)
-![GitHub repo size](https://img.shields.io/github/repo-size/m-sgstyb/stevfns-gmpa?color=orange)
-[![CI](https://github.com/m-sgstyb/stevfns-gmpa/actions/workflows/ci.yml/badge.svg)](https://github.com/m-sgstyb/stevfns-gmpa/actions/workflows/ci.yml)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/y/MOYA-Analytics/stevfns-gmpa?color=green)
+![GitHub repo size](https://img.shields.io/github/repo-size/MOYA-Analytics/stevfns-gmpa?color=orange)
+[![CI](https://github.com/MOYA-Analytics/stevfns-gmpa/actions/workflows/ci.yml/badge.svg)](https://github.com/MOYA-Analytics/stevfns-gmpa/actions/workflows/ci.yml)
 
 
 ![Logo](img/gmpa_logo.png)
 
-This is the STEVFNs model generator fork from the original [STEVFNs model](https://github.com/OmNomNomzzz/STEVFNs/tree/main) containing modelling details used in the Global Mitigation Potential Atlas ([GMPA](https://mitigationatlas.org/)).
+This is the STEVFNs model generator, adapted from the original [STEVFNs model](https://github.com/OmNomNomzzz/STEVFNs/tree/main) (see [License & Citation](#license--citation) for temporal modelling details used in the Global Mitigation Potential Atlas ([GMPA](https://mitigationatlas.org/)).
 
-This repository has shifted package management to use `uv`, so base setup will differ from the current (as of July 2026) original repository until changes are pushed upstream.
+This repository has shifted package management to use `uv`, so base setup will differ from the current (as of July 2026) original repository.
 
 To set up case studies and run different tests, you need to clone this repository as instructed, and follow the setup instructions that follow. 
 
@@ -232,3 +232,7 @@ For example, if you created `id-sg-collab`:
 uv run python run_cases.py --name id-sg-collab
 ```
 
+## License & Citations
+
+* Current License (2026): Modifications and additions as of 2026 ar copyrighted by MOYA Analytics and licensed under the standard MIT License (See [`LICENSE`](LICENSE)).
+* Original Software & Citation Requirement: This project is derived from STEVFNs (Copyright 2021, University of Oxford, authored by Aniq Ahsan), governed by [`LICENSE-ORIGINAL`](LICENSE-ORIGINAL). Per the original terms, any use or distribution of this software must cite the original author(s), the software, and the publications listed in [`CITATIONS.bib`](CITATIONS.bib).
